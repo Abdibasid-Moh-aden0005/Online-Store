@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - Classic Shoes Store</title>
+    <script src="./js/tailwindCss.js" defer></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-700 text-white">
+    <!-- Mobile Menu Toggle Button -->
+    <button
+      id="mobileMenuToggle"
+      class="lg:hidden fixed top-4 left-4 z-50 bg-gray-800 text-white p-3 rounded-lg shadow-lg"
+    >
+      <i class="fas fa-bars text-xl"></i>
+    </button>
+
+    <!-- Sidebar Navigation -->
+    <nav
+      id="sidebar"
+      class="fixed left-0 top-0 h-full w-64 bg-gray-800 border-r border-pink-500/20 z-40 transform -translate-x-full lg:translate-x-0 transition-transform duration-300"
+    >
+      <div class="p-6">
+        <div class="mb-8" data-aos="fade-right">
+          <h1 class="text-2xl font-bold text-pink-400">Classic Shoes</h1>
+          <p class="text-gray-400 text-sm">Luxury Footwear</p>
+        </div>
+
+        <ul class="space-y-2">
+          <li data-aos="fade-right" data-aos-delay="100">
+            <a
+              href="index.html"
+              class="flex items-center space-x-3 px-4 py-3 bg-pink-500/20 border-l-4 border-pink-500 text-pink-400 rounded-lg"
+            >
+              <i class="fas fa-home"></i>
+              <span>Dashboard</span>
+            </a>
+          </li>
+          <li data-aos="fade-right" data-aos-delay="200">
+            <a
+              href="products.html"
+              class="flex items-center space-x-3 px-4 py-3 text-gray-300 hover:bg-gray-700 hover:text-pink-400 rounded-lg transition"
+            >
+              <i class="fas fa-shoe-prints"></i>
+              <span>Products</span>
+            </a>
+          </li>
+          <li data-aos="fade-right" data-aos-delay="300">
+            <a
+              href="contact.html"
+              class="flex items-center space-x-3 px-4 py-3 text-gray-300 hover:bg-gray-700 hover:text-pink-400 rounded-lg transition"
+            >
+              <i class="fas fa-envelope"></i>
+              <span>Contact</span>
+            </a>
+          </li>
+          <li data-aos="fade-right" data-aos-delay="400">
+            <a
+              href="login.html"
+              class="flex items-center space-x-3 px-4 py-3 text-gray-300 hover:bg-gray-700 hover:text-pink-400 rounded-lg transition"
+            >
+              <i class="fas fa-sign-in-alt"></i>
+              <span>Login</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="mt-8 pt-8 border-t border-gray-700">
+          <div
+            class="flex items-center space-x-3 px-4 py-3 text-gray-400"
+            data-aos="fade-right"
+            data-aos-delay="500"
+          >
+            <i class="fas fa-user-circle text-xl"></i>
+            <div>
+              <p class="text-sm font-medium">Admin</p>
+              <p class="text-xs">admin@classicshoes.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Overlay for mobile -->
+    <div
+      id="overlay"
+      class="fixed inset-0 bg-black/50 z-30 lg:hidden hidden"
+    ></div>
+
+    <!-- Main Content -->
+    <main class="lg:ml-64 p-6 lg:p-8">
+      <!-- Header -->
+      <header class="mb-8" data-aos="fade-down">
+        <h1 class="text-4xl font-bold mb-2">Dashboard</h1>
+        <p class="text-gray-400">Welcome back, Administrator</p>
+      </header>
+
+      <!-- Stats Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+        <!-- card one -->
+        <div
+          class="bg-gray-800 border-l-4 border-pink-500 p-4 rounded-lg shadow-lg"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div class="flex items-center justify-between mb-2">
+            <i class="fas fa-dollar-sign text-pink-400"></i>
+            <p
+              class="text-green-400 text-sm mt-2 bg-green-900/50 px-2 py-1 rounded"
+            >
+              <i class="fas fa-arrow-up"></i> +12.5%
+            </p>
+          </div>
+          <div class="flex flex-col p-2">
+            <h3 class="text-gray-400 text-sm">Total Sales</h3>
+            <p class="text-3xl font-bold text-white">$24,450</p>
+          </div>
+        </div>
+        <!-- card two -->
+        <div
+          class="bg-gray-800 border-l-4 border-pink-500 p-4 rounded-lg shadow-lg"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div class="flex items-center justify-between mb-2">
+            <i class="fa-solid fa-shopping-cart text-pink-400"></i>
+            <p
+              class="text-green-400 text-sm mt-2 bg-green-900/50 px-2 py-1 rounded"
+            >
+              <i class="fas fa-arrow-up"></i> +5.5%
+            </p>
+          </div>
+          <div class="flex flex-col p-2">
+            <h3 class="text-gray-400 text-sm">Active Orders</h3>
+            <p class="text-3xl font-bold text-white">328</p>
+          </div>
+        </div>
+        <!-- card three -->
+        <div
+          class="bg-gray-800 border-l-4 border-pink-500 p-4 rounded-lg shadow-lg"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div class="flex items-center justify-between mb-2">
+            <i class="fa-solid fa-users text-pink-400"></i>
+            <p
+              class="text-green-400 text-sm mt-2 bg-green-900/50 px-2 py-1 rounded"
+            >
+              <i class="fas fa-arrow-up"></i> +8%
+            </p>
+          </div>
+          <div class="flex flex-col p-2">
+            <h3 class="text-gray-400 text-sm">New Customers</h3>
+            <p class="text-3xl font-bold text-white">328</p>
+          </div>
+        </div>
+        <!-- card four -->
+
+        <div
+          class="bg-gray-800 border-l-4 border-pink-500 p-4 rounded-lg shadow-lg"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div class="flex items-center justify-between mb-2">
+            <i class="fas fa-store text-pink-400"></i>
+            <p
+              class="text-red-400 text-sm mt-2 bg-red-900/50 px-2 py-1 rounded"
+            >
+              <i class="fas fa-arrow-down"></i> -12.5%
+            </p>
+          </div>
+          <div class="flex flex-col p-2">
+            <h3 class="text-gray-400 text-sm">Stock level</h3>
+            <p class="text-3xl font-bold text-white">1200</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Section -->
+      <div
+        class="bg-gray-800 border-l-4 border-pink-500 p-8 rounded-lg shadow-lg mb-8"
+        data-aos="fade-up"
+        data-aos-delay="500"
+      >
+        <div class="flex flex-col md:flex-row items-center gap-6">
+          <div class="flex-1">
+            <span
+              class="inline-block bg-pink-500 text-white px-3 py-1 rounded-full text-xs font-semibold mb-3"
+              >NEW SEASON</span
+            >
+            <h2 class="text-3xl font-bold mb-4">The Oxford Reimagined</h2>
+            <p class="text-gray-400 mb-6">
+              Discover the new Autumn Collection 2024. Premium Italian leather,
+              timeless style, and modern comfort engineering.
+            </p>
+            <a
+              href="products.html"
+              class="inline-flex items-center space-x-2 bg-pink-500 hover:bg-pink-600 text-white px-6 py-3 rounded-lg transition"
+            >
+              <span>View Collection</span>
+              <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="flex-1">
+            <div
+              class="bg-gray-700 rounded-lg p-8 h-64 flex items-center justify-center"
+            >
+              <i class="fas fa-shoe-prints text-8xl text-pink-400/30"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trending Collections -->
+      <div data-aos="fade-up" data-aos-delay="600">
+        <div class="flex items-center justify-between mb-6">
+          <h2 class="text-2xl font-bold">Trending Collections</h2>
+          <a
+            href="products.html"
+            class="text-pink-400 hover:text-pink-300 transition"
+            >View All <i class="fas fa-arrow-right"></i
+          ></a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div
+            class="bg-gray-800 border-l-4 border-pink-500 rounded-lg overflow-hidden shadow-lg"
+            data-aos="zoom-in"
+            data-aos-delay="100"
+          >
+            <div class="bg-gray-700 h-48 flex items-center justify-center">
+              <img
+                src="./images/img-one.jpg"
+                alt=""
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="p-4">
+              <h3 class="font-bold text-lg mb-2">Italian Loafers</h3>
+              <p class="text-gray-400 text-sm">Premium craftsmanship</p>
+            </div>
+          </div>
+
+          <div
+            class="bg-gray-800 border-l-4 border-pink-500 rounded-lg overflow-hidden shadow-lg"
+            data-aos="zoom-in"
+            data-aos-delay="200"
+          >
+            <div class="bg-gray-700 h-48 flex items-center justify-center">
+              <img
+                src="./images/img-two.jpg"
+                alt="shoes"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="p-4">
+              <h3 class="font-bold text-lg mb-2">Formal Oxfords</h3>
+              <p class="text-gray-400 text-sm">Timeless elegance</p>
+            </div>
+          </div>
+
+          <div
+            class="bg-gray-800 border-l-4 border-pink-500 rounded-lg overflow-hidden shadow-lg"
+            data-aos="zoom-in"
+            data-aos-delay="300"
+          >
+            <div class="bg-gray-700 h-48 flex items-center justify-center">
+              <img
+                src="./images/img-three.jpg"
+                alt="shoes"
+                class="w-full h-full object-cover rounded-lg"
+              />
+            </div>
+            <div class="p-4">
+              <h3 class="font-bold text-lg mb-2">Heritage Boots</h3>
+              <p class="text-gray-400 text-sm">Durable & stylish</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/navigation.js"></script>
+    <script>
+      AOS.init({
+        duration: 800,
+        easing: "ease-in-out",
+        once: true,
+      });
+    </script>
+  </body>
+</html>
